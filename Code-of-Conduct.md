@@ -1,7 +1,7 @@
 # Code of Professional Conduct for the Winnie_Bot Rewrite Project
 
 **Author:** Jason Gillikin  
-**Approver:** Dawn E. Collett, Katie Macke
+**Approver:** Dawn E. Collett, Katie Macke  
 **Effective Date:** v1, 12-Dec-2020
 
 
