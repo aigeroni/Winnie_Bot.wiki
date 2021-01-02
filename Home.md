@@ -1,4 +1,4 @@
-Welcome to the Winnie_Bot wiki!
+Behold! You have arrived at the development wiki for the `Winnie_Bot` renovation project. The following pages will help ground you in the work:
 
 Items of interest:
 * [[Code of Conduct]] -- the conditions that contributors must follow to remain part of the project team.
