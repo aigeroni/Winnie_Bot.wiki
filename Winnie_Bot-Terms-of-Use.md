@@ -8,7 +8,7 @@ _The `Winnie_Bot` service for Discord delivers goal-tracking and challenge-manag
 
 ## Background
 
-The `Winnie_Bot` service was originally developed for three three Discord servers in Australia. Since its debut, very many servers have adopted Winnie, and as such, the [[Core Team]] has experienced all the ways that users both do great things with the software, and do horrible things with the software. This document clarifies accceptable terms of use for both the bot's global instance and the Discord server that supports it.
+The `Winnie_Bot` service was originally developed for three Discord servers in Australia. Since its debut, very many servers have adopted Winnie, and as such, the [[Core Team]] has experienced all the ways that users both do great things with the software, and do horrible things with the software. This document clarifies accceptable terms of use for both the bot's global instance and the Discord server that supports it.
 
 This document governs server owners and end users. People who participate in the development of Winnie are further bound to the [Contributor Code of Conduct](https://github.com/aigeroni/Winnie_Bot/wiki/Code-of-Conduct).
 
