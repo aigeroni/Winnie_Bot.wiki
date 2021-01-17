@@ -14,21 +14,21 @@ If you want to use Winnie, or be part of Winnie's community spaces, you need to 
 
 The Terms of Use are for people who use Winnie, and people who own Discord servers with Winnie in. People who help to make Winnie need to follow the [Contributor Code of Conduct](https://github.com/aigeroni/Winnie_Bot/wiki/Code-of-Conduct).
 
-## Usage of the Bot Instance
+## Using Winnie
 
 `Winnie_Bot` is released under a software license called GPL3.  A software license is a document that tells people who write computer code what they can and can't do with other people's code. Under GPL3, anyone can make an instance, which is a copy of Winnie in Discord, and add it to their own Discord server. The Core Team also have an instance of Winnie that anyone can add to their own Discord servers. You can also see leaderboards with other groups on them when you use our instance.
 If you own a server with our instance of Winnie installed, you have to follow these rules, and help people in your server to follow them too.
 
-1. No one may engage in behavior intended to break the instance, including the exploitation of known bugs in the software or probing for unknowns bugs. People experienced at security must join the server and become a contributor to assist formally with software hardening.
-2. The server owner and moderators must prohibit users from entering inappropriate content into any public Winnie space. For the purpose of this term, "inappropriate content" includes material that harasses individuals; demeans groups of individuals on the basis of a shared identity; consists of slurs or vulgarities; inserts code, emoji, or URLs; or relates content inappropriate for minors. Additionally, for the purpose of this term, "any public Winnie space" means any user-defined text area that can be seen by others, including the names of challenges and goals.
+1. If you know that doing something breaks Winnie, do not do it. If you want to find new ways to break Winnie, you need to come to the [community server](https://discord.gg/mvZZMhK) and become a contributor. A contributor is someone who helps to make Winnie better.
+2. People who own a server that Winnie is in must tell people in their server not to put inappropriate things into the bits of Winnie that other people can see. Inappropriate content is content that harasses people, belittles a person or group of people because of how they identify, has slurs or swear words in it, has computer code, emoji, or URLs in it, or is not appropriate for children.
 
-The Core Team strongly encourages the server owner or a delegate with Manage Server privileges tojoin the `Winnie_Bot Community Server` [on Discord](https://discord.gg/mvZZMhK) and, at a minimum, periodically review the **#announcements** channel. It's sufficient for one person from each server to join, although anyone is welcome.
+We encourage people who own servers with Winnie in them to join the `Winnie_Bot Community Server` [on Discord](https://discord.gg/mvZZMhK), or have someone else who moderates the server with them join. We also ask that you check the **#announcements** channel at least once a month. Anyone who wants to join the community server can join, not just server owners.
 
-Any server or server owner not compliant with these terms will receive notice by a member of the Core Team. This notice will detail the steps to correct the compliance gap. If a server administrator proves unwilling or unable to ensure that the Discord server or its users honor these Terms of Use, the `Winnie_Bot` product owner will deploy code to disconnect the offending server from the global Winnie instance. This disconnection may be for as long or as little time as it takes to ensure that the offending server does not adversely affect the bot or other servers' members.
+If you don't follow these terms, someone from the Core Team will talk to you and ask you to fix the problems. If you don't, or can't, fix them, we will stop your server from using Winnie until we can make sure that other people using Winnie are not hurt by the problem.
 
-## Usage of the Discord Community Server
+## Using the Discord Community Server
 
-Any person is free to join the [**Winnie_Bot Community Server**](https://discord.gg/mvZZMhK). People who join the community server must agree to the terms and conditions specified in the Welcome Screen. As of January 2021, those terms include:
+Anyone can join the [**Winnie_Bot Community Server**](https://discord.gg/mvZZMhK). People who join the community server must agree to the terms and conditions on the Welcome Screen. As of January 2021, those terms include:
 
 1. Anything that is against [Discord's Community Guidelines](https://discordapp.com/guidelines) is also against the rules here.
 2. Be respectful of others and their identities. That means using correct names and pronouns, as well. Abusive behavior is grounds for an immediate ban.
