@@ -1,8 +1,10 @@
 # Terms of Use - Plain Language
 
 Author: Dawn E. Collett
-Approver:  
-Effective Date: v0, 2020-01-17 
+Approver: Jason Gillikin
+Effective Date: v0, 2020-01-17
+
+Click [here](https://github.com/aigeroni/Winnie_Bot/wiki/Winnie_Bot-Terms-of-Use) for a non-plain language version of these terms.
 
 _`Winnie_Bot` is a chatbot for Discord. A chatbot is a computer program that replies to messages that you send.
 Winnie was made for people who write stories.  She keeps track of word goals, and runs challenges so that you can see how much you can write.
