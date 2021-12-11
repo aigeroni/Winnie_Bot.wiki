@@ -2,7 +2,7 @@
 
 Author: Jason Gillikin  
 Approver: Dawn E. Collett  
-Effective Date: v0, 15-Jan-2020
+Effective Date: v0, 2020-01-17
 
 Click [here](https://github.com/aigeroni/Winnie_Bot/wiki/Winnie_Bot-Plain-Language-Terms-of-Use) for a plain language version of these terms.
 
