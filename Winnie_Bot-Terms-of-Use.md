@@ -1,8 +1,10 @@
 # Terms of Use
 
 Author: Jason Gillikin  
-Approver:  
-Effective Date: v0, 15-Jan-2020  
+Approver: Dawn E. Collett
+Effective Date: v0, 15-Jan-2020
+
+Click [here](https://github.com/aigeroni/Winnie_Bot/wiki/Winnie_Bot-Plain-Language-Terms-of-Use) for a plain language version of these terms.
 
 _The `Winnie_Bot` service for Discord delivers goal-tracking and challenge-management tools optimized for writers. Using the bot's default instance or the services adjacent to it requires good behavior as outlined by this Terms of Use framework._
 
