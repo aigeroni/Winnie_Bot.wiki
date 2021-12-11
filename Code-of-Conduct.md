@@ -2,7 +2,7 @@
 
 **Author:** Jason Gillikin  
 **Approver:** Dawn E. Collett, Katie Macke  
-**Effective Date:** v1, 12-Dec-2020
+**Effective Date:** v1, 2020-12-12
 
 
 The `Winnie_Bot` initiative includes contributors from around the world, volunteering their time and expertise to support this valuable open-source project. Many of these contributors identify with historically marginalized communities or have experienced significant trauma in their personal lives. For that reason, a clear and enforced code of conduct is essential to ensure that all volunteers participate with dignity and that the work unfolds without causing personal harm or delaying the progress of the project.
