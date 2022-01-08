@@ -4,7 +4,7 @@ Author: Dawn E. Collett
 Approver: Jason Gillikin  
 Effective Date: v0, 2021-01-17
 
-Click [here](https://github.com/aigeroni/Winnie_Bot/wiki/Winnie_Bot-Terms-of-Use) for a non-plain language version of these terms.
+You can use this Code of Conduct, or bits of it, as long as you follow the rules of the [CC BY-4.0](https://creativecommons.org/licenses/by/4.0/) license.  A license is a document that tells you what you can and can't do with someone else's work.  Click [here](https://github.com/aigeroni/Winnie_Bot/wiki/Winnie_Bot-Terms-of-Use) for a non-plain language version of these terms.
 
 _`Winnie_Bot` is a chatbot for Discord. A chatbot is a computer program that replies to messages that you send.
 Winnie was made for people who write stories.  She keeps track of word goals, and runs challenges so that you can see how much you can write.
