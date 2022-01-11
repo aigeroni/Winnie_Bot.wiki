@@ -4,7 +4,7 @@ Author: Jason Gillikin
 Approver: Dawn E. Collett  
 Effective Date: v0, 2021-01-17
 
-The `Winnie_Bot` Code of Professional Conduct is licensed under the [CC BY-4.0](https://creativecommons.org/licenses/by/4.0/) license.  Click [here](https://github.com/aigeroni/Winnie_Bot/wiki/Winnie_Bot-Plain-Language-Terms-of-Use) for a plain language version of these terms.
+The `Winnie_Bot` Terms of Use are licensed under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.  Click [here](https://github.com/aigeroni/Winnie_Bot/wiki/Winnie_Bot-Plain-Language-Terms-of-Use) for a plain language version of these terms.
 
 _The `Winnie_Bot` service for Discord delivers goal-tracking and challenge-management tools optimized for writers. Using the bot's default instance or the services adjacent to it requires good behavior as outlined by this Terms of Use framework._
 
